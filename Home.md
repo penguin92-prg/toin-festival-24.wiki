@@ -6,7 +6,7 @@
 
 ## 解説ページ一覧
 ### HTMLについて
-- [[2024 桐蔭祭サイト HTMLファイル 解説](https://github.com/nearfactory/toin-festival/wiki/2024-%E6%A1%90%E8%94%AD%E7%A5%AD%E3%82%B5%E3%82%A4%E3%83%88-HTML%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB-%E8%A7%A3%E8%AA%AC)](https://github.com/nearfactory/toin-festival/wiki/2024-%E6%A1%90%E8%94%AD%E7%A5%AD%E3%82%B5%E3%82%A4%E3%83%88-HTML%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB-%E8%A7%A3%E8%AA%AC)
+- [2024 桐蔭祭サイト HTMLファイル 解説 | 2024.10.25](https://github.com/nearfactory/toin-festival/wiki/2024-%E6%A1%90%E8%94%AD%E7%A5%AD%E3%82%B5%E3%82%A4%E3%83%88-HTML%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB-%E8%A7%A3%E8%AA%AC)
 ### CSSについて
 ### JSについて
 ### 開発環境について
